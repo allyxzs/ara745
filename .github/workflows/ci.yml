@@ -1,0 +1,21 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Testes, demo e gráfico
+        run: |
+          chmod +x bin/ara745
+          ./bin/ara745 --version
+          node --test tests/*.test.ts
+          ./bin/ara745 demo
+          ./bin/ara745 assinar exemplo/artefato.json > /tmp/ara745-assinado.json
+          diff exemplo/artefato-assinado.json /tmp/ara745-assinado.json
+          ./bin/ara745 verificar exemplo/artefato-assinado.json --arquivos exemplo/artefato.json
+          ./bin/ara745 grafico > /tmp/ara745-grafico.svg
+          diff assets/grafico.svg /tmp/ara745-grafico.svg
