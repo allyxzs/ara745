@@ -1,0 +1,38 @@
+{
+  "manifesto": {
+    "artefato": "vitrine-exemplo",
+    "versao": "2.4.0",
+    "arquivos": [
+      {
+        "caminho": "MANIFESTO.txt",
+        "sha256": "56bf3467f937624ca6c2572d98a28dbb6815acb2ed01be817b2d709fd579414c",
+        "tamanho": 54
+      },
+      {
+        "caminho": "dist/app.js",
+        "sha256": "5d2c63bda653da447f1398ab084f0833a4c14bebda95ae49231f9de8f4f3b907",
+        "tamanho": 38
+      },
+      {
+        "caminho": "dist/estilo.css",
+        "sha256": "b207f4cc3ba74949a2871e103a7c2bc63b7cf01a9333005b7716b940a7bc5db7",
+        "tamanho": 45
+      },
+      {
+        "caminho": "dist/index.html",
+        "sha256": "d7907b26b84c02d42c38beb40e9cd0ddf750a58568d004160821e93b5f2aaeb8",
+        "tamanho": 46
+      },
+      {
+        "caminho": "dist/logo.svg",
+        "sha256": "4bc67fb686f88d5fd81a5d0e90998a2c1157e3472682156254c66e156276fd8c",
+        "tamanho": 63
+      }
+    ]
+  },
+  "algoritmo": "HMAC-SHA256",
+  "hash_manifesto": "f6c67c1a7d82ab04b4419618aa65c9cd984317aac77aa0a7e7cce45f9faee010",
+  "assinatura": "1ced07958fe6ae0fcac03941f95e7ff96a2002fe075fa8c8dec01f8c8b855658",
+  "assinado_em": "2026-12-16T00:00:00Z",
+  "chave_id": "dc916500c86f"
+}
